@@ -1,0 +1,180 @@
+<section class="collection-banner">
+<div class="collection-bg">
+<img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=1920&q=80" alt="Collection">
+</div>
+<div class="collection-content">
+<div class="collection-text reveal">
+<span class="collection-label" data-key="colLabel">مجموعة حصرية</span>
+<h2 class="collection-title" data-key="colTitle">مجموعة <span>الأميرة</span><br>الصيفية</h2>
+<p class="collection-desc" data-key="colDesc">تصاميم مستوحاة من روح الشرق، مصنوعة يدوياً بأجود المعادن النبيلة والأحجار الكريمة. كل قطعة تحكي قصة فريدة من الأناقة والترف.</p>
+<div class="collection-stats">
+<div class="stat-item">
+<div class="stat-number">150+</div>
+<div class="stat-label" data-key="stat1">تصميم حصري</div>
+</div>
+<div class="stat-item">
+<div class="stat-number">24K</div>
+<div class="stat-label" data-key="stat2">ذهب خالص</div>
+</div>
+<div class="stat-item">
+<div class="stat-number">100%</div>
+<div class="stat-label" data-key="stat3">ضمان الجودة</div>
+</div>
+</div>
+<a href="#" class="btn btn-primary" data-key="viewCol"><i class="fas fa-eye"></i> عرض المجموعة</a>
+</div>
+<div class="collection-images reveal">
+<div class="collection-img">
+<img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=600&q=80" alt="Collection 1">
+</div>
+<div class="collection-img">
+<img src="https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?w=600&q=80" alt="Collection 2">
+</div>
+</div>
+</div>
+</section>
+
+<section class="section testimonials-section">
+<div class="section-header reveal">
+<span class="section-label" data-key="testLabel">آراء العملاء</span>
+<h2 class="section-title" data-key="testTitle">ماذا <span>يقولون</span> عنا</h2>
+</div>
+<div class="testimonials-slider reveal">
+<div class="testimonial-card" id="testimonial1">
+<p class="testimonial-quote">"تجربة تسوق لا تُنسى! الجودة فاقت توقعاتي، والتصاميم فريدة من نوعها. أصبحت LUMIÈRE وجهتي الأولى لشراء الإكسسوارات الفاخرة."</p>
+<div class="testimonial-author">
+<img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80" alt="Sarah" class="author-avatar">
+<div class="author-info">
+<div class="author-name">سارة العمري</div>
+<div class="author-title">مصممة أزياء</div>
+</div>
+</div>
+</div>
+<div class="testimonial-dots">
+<div class="dot active" onclick="showTestimonial(0)"></div>
+<div class="dot" onclick="showTestimonial(1)"></div>
+<div class="dot" onclick="showTestimonial(2)"></div>
+</div>
+</div>
+</section>
+
+<section class="newsletter-section">
+<div class="newsletter-content reveal">
+<h2 class="newsletter-title" data-key="newsTitle">انضمي إلى <span>عالمنا</span></h2>
+<p class="newsletter-desc" data-key="newsDesc">اشتركي الآن واحصلي على خصم 20% على أول عملية شراء، بالإضافة إلى الوصول المبكر للمجموعات الجديدة</p>
+<form class="newsletter-form" onsubmit="subscribe(event)">
+<input type="email" class="newsletter-input" placeholder="بريدك الإلكتروني" required>
+<button type="submit" class="btn btn-primary" data-key="subscribe">اشتركي الآن</button>
+</form>
+</div>
+</section>
+
+<footer class="footer">
+<div class="footer-grid">
+<div class="footer-brand">
+<div class="logo">
+<div class="logo-icon"></div>
+<span class="logo-text">LUMIÈRE</span>
+</div>
+<p class="footer-desc" data-key="footerDesc">وجهتك الأولى للإكسسوارات الفاخرة. نقدم لكِ تشكيلة فريدة من المجوهرات والإكسسوارات المصممة بأعلى معايير الجودة والفن.</p>
+<div class="social-links">
+<a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+<a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+<a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+<a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
+<a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+</div>
+</div>
+<div>
+<h4 class="footer-title" data-key="linksTitle">روابط سريعة</h4>
+<ul class="footer-links">
+<li><a href="#" data-key="link1">من نحن</a></li>
+<li><a href="#" data-key="link2">المجموعات</a></li>
+<li><a href="#" data-key="link3">جديدنا</a></li>
+<li><a href="#" data-key="link4">العروض</a></li>
+<li><a href="#" data-key="link5">المدونة</a></li>
+</ul>
+</div>
+<div>
+<h4 class="footer-title" data-key="helpTitle">خدمة العملاء</h4>
+<ul class="footer-links">
+<li><a href="#" data-key="help1">الأسئلة الشائعة</a></li>
+<li><a href="#" data-key="help2">سياسة الإرجاع</a></li>
+<li><a href="#" data-key="help3">الشحن والتوصيل</a></li>
+<li><a href="#" data-key="help4">حماية المشتري</a></li>
+<li><a href="#" data-key="help5">اتصل بنا</a></li>
+</ul>
+</div>
+<div>
+<h4 class="footer-title" data-key="contactTitle">تواصل معنا</h4>
+<div class="footer-contact-item">
+<i class="fas fa-map-marker-alt"></i>
+<span>الرياض، المملكة العربية السعودية</span>
+</div>
+<div class="footer-contact-item">
+<i class="fas fa-phone"></i>
+<span>+966 50 123 4567</span>
+</div>
+<div class="footer-contact-item">
+<i class="fas fa-envelope"></i>
+<span>hello@lumiere.com</span>
+</div>
+<div class="footer-contact-item">
+<i class="fas fa-clock"></i>
+<span data-key="hours">الأحد - الخميس: 9ص - 9م</span>
+</div>
+</div>
+</div>
+<div class="footer-bottom">
+<p data-key="copyright">© 2026 LUMIÈRE. جميع الحقوق محفوظة.</p>
+<div class="payment-methods">
+<i class="fab fa-cc-visa"></i>
+<i class="fab fa-cc-mastercard"></i>
+<i class="fab fa-cc-amex"></i>
+<i class="fab fa-cc-apple-pay"></i>
+<i class="fab fa-cc-paypal"></i>
+</div>
+</div>
+</footer>
+
+<div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+<div class="cart-sidebar" id="cartSidebar">
+<div class="cart-header">
+<h3 class="cart-title" data-key="cartTitle">سلة التسوق</h3>
+<button class="cart-close" onclick="toggleCart()"><i class="fas fa-times"></i></button>
+</div>
+<div class="cart-items" id="cartItems">
+<div style="text-align:center; padding: 60px 20px; color: #888;">
+<i class="fas fa-shopping-bag" style="font-size: 3rem; margin-bottom: 20px; color: #ddd;"></i>
+<p data-key="emptyCart">سلة التسوق فارغة</p>
+</div>
+</div>
+<div class="cart-footer">
+<div class="cart-total">
+<span data-key="total">المجموع</span>
+<span id="cartTotal">0 ر.س</span>
+</div>
+<button class="btn btn-primary" style="width: 100%;" data-key="checkout">إتمام الشراء</button>
+</div>
+</div>
+
+<div class="modal-overlay" id="quickViewModal" onclick="closeQuickView()">
+<div class="modal-content" onclick="event.stopPropagation()">
+<div class="modal-image">
+<img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=800&q=80" alt="Product">
+</div>
+<div class="modal-details">
+<button class="modal-close" onclick="closeQuickView()"><i class="fas fa-times"></i></button>
+<span style="color: var(--gold); font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase;">قلادات</span>
+<h2 style="font-family: 'Playfair Display', serif; font-size: 2rem; margin: 15px 0;">قلادة ذهبية فيرساي</h2>
+<div style="display: flex; align-items: center; gap: 15px; margin-bottom: 20px;">
+<span style="font-size: 1.5rem; font-weight: 700; color: var(--gold);">1,299 ر.س</span>
+<span style="text-decoration: line-through; color: #888;">1,599 ر.س</span>
+</div>
+<p style="color: #666; line-height: 1.8; margin-bottom: 25px;">قلادة فاخرة مصنوعة من الذهب عيار 18 قيراط، مرصعة بالأحجار الكريمة. تصميم مستوحى من قصر فيرساي الفرنسي، يجمع بين الأصالة والحداثة.</p>
+<button class="btn btn-primary" onclick="addToCart('قلادة ذهبية فيرساي', 1299); closeQuickView();" style="width: 100%;">
+<i class="fas fa-shopping-bag"></i> أضف إلى السلة
+</button>
+</div>
+</div>
+</div>
