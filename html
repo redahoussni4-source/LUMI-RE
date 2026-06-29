@@ -1,0 +1,211 @@
+<script>
+const translations = {
+ar: {
+home: 'الرئيسية', collections: 'المجموعات', new: 'جديد', about: 'عنّا', contact: 'تواصل',
+heroSubtitle: 'مجموعة صيف 2026', heroTitle: 'أناقة لا <span>تُضاهى</span><br>لأجمل لحظاتك',
+heroDesc: 'اكتشفي تشكيلتنا الفاخرة من الإكسسوارات المصممة بإتقان، حيث يلتقي الفن بالأناقة في كل قطعة',
+shopNow: '<i class="fas fa-shopping-bag"></i> تسوقي الآن', explore: 'استكشفي المجموعة', scroll: 'اسحبي للأسفل',
+catLabel: 'تصنيفاتنا', catTitle: 'اكتشفي <span>عالمك</span> الخاص',
+cat1: 'قلادات', cat2: 'أقراط', cat3: 'خواتم', cat4: 'أساور',
+prodLabel: 'منتجات مميزة', prodTitle: 'الأكثر <span>مبيعاً</span>',
+colLabel: 'مجموعة حصرية', colTitle: 'مجموعة <span>الأميرة</span><br>الصيفية',
+colDesc: 'تصاميم مستوحاة من روح الشرق، مصنوعة يدوياً بأجود المعادن النبيلة والأحجار الكريمة. كل قطعة تحكي قصة فريدة من الأناقة والترف.',
+stat1: 'تصميم حصري', stat2: 'ذهب خالص', stat3: 'ضمان الجودة', viewCol: '<i class="fas fa-eye"></i> عرض المجموعة',
+testLabel: 'آراء العملاء', testTitle: 'ماذا <span>يقولون</span> عنا',
+newsTitle: 'انضمي إلى <span>عالمنا</span>', newsDesc: 'اشتركي الآن واحصلي على خصم 20% على أول عملية شراء، بالإضافة إلى الوصول المبكر للمجموعات الجديدة',
+subscribe: 'اشتركي الآن',
+footerDesc: 'وجهتك الأولى للإكسسوارات الفاخرة. نقدم لكِ تشكيلة فريدة من المجوهرات والإكسسوارات المصممة بأعلى معايير الجودة والفن.',
+linksTitle: 'روابط سريعة', link1: 'من نحن', link2: 'المجموعات', link3: 'جديدنا', link4: 'العروض', link5: 'المدونة',
+helpTitle: 'خدمة العملاء', help1: 'الأسئلة الشائعة', help2: 'سياسة الإرجاع', help3: 'الشحن والتوصيل', help4: 'حماية المشتري', help5: 'اتصل بنا',
+contactTitle: 'تواصل معنا', hours: 'الأحد - الخميس: 9ص - 9م', copyright: '© 2026 LUMIÈRE. جميع الحقوق محفوظة.',
+cartTitle: 'سلة التسوق', emptyCart: 'سلة التسوق فارغة', total: 'المجموع', checkout: 'إتمام الشراء'
+},
+en: {
+home: 'Home', collections: 'Collections', new: 'New', about: 'About', contact: 'Contact',
+heroSubtitle: 'Summer 2026 Collection', heroTitle: 'Unmatched <span>Elegance</span><br>For Your Finest Moments',
+heroDesc: 'Discover our luxurious collection of meticulously crafted accessories, where art meets elegance in every piece',
+shopNow: '<i class="fas fa-shopping-bag"></i> Shop Now', explore: 'Explore Collection', scroll: 'Scroll Down',
+catLabel: 'Our Categories', catTitle: 'Discover Your <span>World</span>',
+cat1: 'Necklaces', cat2: 'Earrings', cat3: 'Rings', cat4: 'Bracelets',
+prodLabel: 'Featured Products', prodTitle: 'Best <span>Sellers</span>',
+colLabel: 'Exclusive Collection', colTitle: 'The Princess<br><span>Summer</span> Collection',
+colDesc: 'Designs inspired by the spirit of the East, handcrafted with the finest noble metals and precious stones. Each piece tells a unique story of elegance and luxury.',
+stat1: 'Exclusive Designs', stat2: 'Pure Gold', stat3: 'Quality Guarantee', viewCol: '<i class="fas fa-eye"></i> View Collection',
+testLabel: 'Customer Reviews', testTitle: 'What They <span>Say</span> About Us',
+newsTitle: 'Join Our <span>World</span>', newsDesc: 'Subscribe now and get 20% off your first purchase, plus early access to new collections',
+subscribe: 'Subscribe Now',
+footerDesc: 'Your premier destination for luxury accessories. We offer a unique collection of jewelry and accessories crafted with the highest standards of quality and art.',
+linksTitle: 'Quick Links', link1: 'About Us', link2: 'Collections', link3: 'What\'s New', link4: 'Offers', link5: 'Blog',
+helpTitle: 'Customer Service', help1: 'FAQ', help2: 'Return Policy', help3: 'Shipping & Delivery', help4: 'Buyer Protection', help5: 'Contact Us',
+contactTitle: 'Contact Us', hours: 'Sun - Thu: 9AM - 9PM', copyright: '© 2026 LUMIÈRE. All Rights Reserved.',
+cartTitle: 'Shopping Cart', emptyCart: 'Your cart is empty', total: 'Total', checkout: 'Checkout'
+},
+fr: {
+home: 'Accueil', collections: 'Collections', new: 'Nouveau', about: 'À Propos', contact: 'Contact',
+heroSubtitle: 'Collection Été 2026', heroTitle: 'Une Élégance <span>Inégalée</span><br>Pour Vos Plus Beaux Moments',
+heroDesc: 'Découvrez notre collection luxueuse d\'accessoires méticuleusement conçus, où l\'art rencontre l\'élégance dans chaque pièce',
+shopNow: '<i class="fas fa-shopping-bag"></i> Acheter', explore: 'Explorer la Collection', scroll: 'Défiler',
+catLabel: 'Nos Catégories', catTitle: 'Découvrez Votre <span>Monde</span>',
+cat1: 'Colliers', cat2: 'Boucles', cat3: 'Bagues', cat4: 'Bracelets',
+prodLabel: 'Produits en Vedette', prodTitle: 'Meilleures <span>Ventes</span>',
+colLabel: 'Collection Exclusive', colTitle: 'Collection <span>Princesse</span><br>Été',
+colDesc: 'Des designs inspirés par l\'esprit de l\'Orient, fabriqués à la main avec les plus beaux métaux nobles et pierres précieuses. Chaque pièce raconte une histoire unique d\'élégance et de luxe.',
+stat1: 'Designs Exclusifs', stat2: 'Or Pur', stat3: 'Garantie Qualité', viewCol: '<i class="fas fa-eye"></i> Voir la Collection',
+testLabel: 'Avis Clients', testTitle: 'Ce Qu\'ils <span>Disent</span> de Nous',
+newsTitle: 'Rejoignez Notre <span>Monde</span>', newsDesc: 'Abonnez-vous maintenant et obtenez 20% de réduction sur votre premier achat, plus un accès anticipé aux nouvelles collections',
+subscribe: 'S\'abonner',
+footerDesc: 'Votre destination privilégiée pour les accessoires de luxe. Nous proposons une collection unique de bijoux et accessoires conçus selon les plus hauts standards de qualité et d\'art.',
+linksTitle: 'Liens Rapides', link1: 'À Propos', link2: 'Collections', link3: 'Nouveautés', link4: 'Offres', link5: 'Blog',
+helpTitle: 'Service Client', help1: 'FAQ', help2: 'Politique de Retour', help3: 'Livraison', help4: 'Protection Acheteur', help5: 'Contact',
+contactTitle: 'Contactez-nous', hours: 'Dim - Jeu: 9h - 21h', copyright: '© 2026 LUMIÈRE. Tous Droits Réservés.',
+cartTitle: 'Panier', emptyCart: 'Votre panier est vide', total: 'Total', checkout: 'Commander'
+}
+};
+
+let currentLang = 'ar';
+let cart = [];
+
+function changeLang(lang) {
+currentLang = lang;
+document.body.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+document.documentElement.setAttribute('lang', lang);
+document.documentElement.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+
+document.querySelectorAll('.lang-option').forEach(opt => opt.classList.remove('active'));
+document.querySelector(`.lang-option[data-lang="${lang}"]`).classList.add('active');
+
+const langNames = { ar: 'العربية', en: 'English', fr: 'Français' };
+document.getElementById('currentLang').textContent = langNames[lang];
+
+document.querySelectorAll('[data-key]').forEach(el => {
+const key = el.getAttribute('data-key');
+if (translations[lang][key]) {
+el.innerHTML = translations[lang][key];
+}
+});
+
+updateCartDisplay();
+}
+
+function toggleCart() {
+document.getElementById('cartSidebar').classList.toggle('open');
+document.getElementById('cartOverlay').classList.toggle('open');
+}
+
+function addToCart(name, price) {
+cart.push({ name, price });
+document.getElementById('cartCount').textContent = cart.length;
+showToast(translations[currentLang].shopNow ? 'Added to cart!' : 'Added to cart!');
+updateCartDisplay();
+}
+
+function updateCartDisplay() {
+const cartItems = document.getElementById('cartItems');
+const cartTotal = document.getElementById('cartTotal');
+
+if (cart.length === 0) {
+cartItems.innerHTML = `
+<div style="text-align:center; padding: 60px 20px; color: #888;">
+<i class="fas fa-shopping-bag" style="font-size: 3rem; margin-bottom: 20px; color: #ddd;"></i>
+<p>${translations[currentLang].emptyCart}</p>
+</div>`;
+cartTotal.textContent = '0 ر.س';
+} else {
+let total = 0;
+cartItems.innerHTML = cart.map((item, i) => {
+total += item.price;
+return `
+<div class="cart-item">
+<img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=200&q=80" class="cart-item-img" alt="">
+<div class="cart-item-details">
+<div class="cart-item-name">${item.name}</div>
+<div class="cart-item-price">${item.price.toLocaleString()} ر.س</div>
+</div>
+<button class="cart-item-remove" onclick="removeFromCart(${i})"><i class="fas fa-trash"></i></button>
+</div>`;
+}).join('');
+cartTotal.textContent = total.toLocaleString() + ' ر.س';
+}
+}
+
+function removeFromCart(index) {
+cart.splice(index, 1);
+document.getElementById('cartCount').textContent = cart.length;
+updateCartDisplay();
+}
+
+function openQuickView() {
+document.getElementById('quickViewModal').classList.add('open');
+}
+
+function closeQuickView() {
+document.getElementById('quickViewModal').classList.remove('open');
+}
+
+function toggleSearch() {
+showToast('Search feature coming soon!');
+}
+
+function showToast(msg) {
+const toast = document.getElementById('toast');
+document.getElementById('toastMsg').textContent = msg;
+toast.classList.add('show');
+setTimeout(() => toast.classList.remove('show'), 3000);
+}
+
+function subscribe(e) {
+e.preventDefault();
+showToast('Thank you for subscribing!');
+e.target.reset();
+}
+
+function showTestimonial(index) {
+document.querySelectorAll('.dot').forEach(d => d.classList.remove('active'));
+document.querySelectorAll('.dot')[index].classList.add('active');
+}
+
+const observer = new IntersectionObserver((entries) => {
+entries.forEach(entry => {
+if (entry.isIntersecting) {
+entry.target.classList.add('active');
+}
+});
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+window.addEventListener('scroll', () => {
+document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+});
+
+const particlesContainer = document.getElementById('particles');
+for (let i = 0; i < 30; i++) {
+const particle = document.createElement('div');
+particle.className = 'particle';
+particle.style.left = Math.random() * 100 + '%';
+particle.style.animationDelay = Math.random() * 15 + 's';
+particle.style.animationDuration = (10 + Math.random() * 10) + 's';
+particlesContainer.appendChild(particle);
+}
+
+document.addEventListener('mousemove', (e) => {
+const glow = document.getElementById('cursorGlow');
+glow.style.left = e.clientX + 'px';
+glow.style.top = e.clientY + 'px';
+});
+
+setTimeout(() => {
+document.getElementById('loader').classList.add('hidden');
+}, 2500);
+
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+anchor.addEventListener('click', function(e) {
+e.preventDefault();
+document.querySelector(this.getAttribute('href')).scrollIntoView({
+behavior: 'smooth'
+});
+});
+});
+</script>
+</body>
+</html>
